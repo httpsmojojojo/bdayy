@@ -743,3 +743,174 @@ body {
     font-size: 3rem;
   }
 }
+
+@media (max-width: 480px) {
+  /* Prevent mobile browser UI from clipping fixed/absolute layouts */
+  body {
+    min-height: 100svh;
+  }
+
+  /* Preloader */
+  .preloader h2 {
+    font-size: 2.4rem;
+    margin-bottom: 18px;
+  }
+  .loading-bar {
+    width: min(300px, 82vw);
+  }
+  .loading-text {
+    font-size: 1rem;
+  }
+
+  /* Card */
+  .birthday-card {
+    width: min(420px, 92vw);
+    height: 440px;
+  }
+  .card-front,
+  .card-back {
+    padding: 28px;
+    border-radius: 18px;
+  }
+  .envelope-icon {
+    font-size: 76px;
+    margin-bottom: 18px;
+  }
+  .card-front h1 {
+    font-size: 40px;
+  }
+  .card-front p {
+    font-size: 18px;
+  }
+  .card-back h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+  }
+  .card-back p {
+    font-size: 16px;
+  }
+  .open-btn {
+    padding: 14px 34px;
+    font-size: 18px;
+  }
+
+  /* Timeline typography */
+  .timeline-container > div {
+    top: 16vh;
+  }
+  .section-one {
+    font-size: 2.4rem;
+  }
+  .section-two {
+    font-size: 1.2rem;
+    padding-top: 12rem;
+  }
+  .section-three {
+    font-size: 2rem;
+  }
+  .text-box p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  .text-box .fake-btn {
+    padding: 10px 22px;
+    bottom: -62px;
+    right: 14px;
+  }
+
+  .section-five p {
+    font-size: 1.65rem;
+  }
+  .section-five .idea-5 {
+    font-size: 3.1rem;
+  }
+  .idea-6 span {
+    font-size: 7.2rem;
+  }
+
+  /* Wish section */
+  .profile-picture {
+    width: 210px;
+    height: 210px;
+  }
+  .hat {
+    width: 80px;
+    top: -18%;
+  }
+  .wish-hbd {
+    font-size: 2.2rem;
+  }
+  .wish h5 {
+    font-size: 1.15rem;
+  }
+
+  /* Cake section */
+  .section-cake {
+    top: 12vh;
+  }
+  .cake-title {
+    font-size: 2.5rem;
+    margin-bottom: 22px;
+  }
+  .realistic-cake {
+    transform: scale(0.7);
+  }
+  .blow-instruction {
+    margin-top: 28px;
+    font-size: 1.15rem;
+  }
+  .blown-message {
+    margin-top: 22px;
+    font-size: 2rem;
+  }
+
+  /* Final section */
+  .section-nine p {
+    font-size: 1.35rem;
+  }
+  .last-smile {
+    font-size: 2.1rem;
+  }
+
+  /* Music control */
+  .music-control {
+    width: 56px;
+    height: 56px;
+    bottom: 18px;
+    right: 18px;
+  }
+  .music-control span {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 360px) {
+  .birthday-card {
+    height: 410px;
+  }
+  .card-front h1 {
+    font-size: 36px;
+  }
+  .card-back h2 {
+    font-size: 32px;
+  }
+  .section-two {
+    padding-top: 10.5rem;
+  }
+  .section-five .idea-5 {
+    font-size: 2.75rem;
+  }
+  .idea-6 span {
+    font-size: 6.3rem;
+  }
+  .profile-picture {
+    width: 190px;
+    height: 190px;
+  }
+  .cake-title {
+    font-size: 2.2rem;
+  }
+  .blown-message {
+    font-size: 1.8rem;
+  }
+}
